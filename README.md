@@ -1,31 +1,37 @@
 [< Return](https://github.com/saractuna/)
 <h1>Loudbird</h1>
 
-An arcade-style game combining boomerang-based camera physics, target shooting and dodge-mechanics in a forest setting. Players compete against the clock to hit spawning beehives across a river while evading falling objects, with randomized powerups adding unpredictability.
+2D arcade game where players catch falling coins and dodge bombs against the clock to maximize their score. The game features innovative voice-control mechanics using the Windows' text-to-speech feature and integrates a cloud-based PlayFab database system that enables account creation, login authentication, and competitive leaderboard tracking.
 <br />
 <br />
 
 
 <h2>Languages and Utilities Used:</h2>
 
-- <b>C#</b> 
-- <b>Unity</b>
+- C#
+ 
+- Unity
 <br />
 
+- Microsoft Playfab
+ 
+- Windows Speech
 
-<h2>Walk-through:</h2>
+
+
+<h2>Snapshots</h2>
 
 <p align="center">
 
-![frenzy1](https://github.com/user-attachments/assets/8f74fa13-6d7f-4606-a5bf-b5508b16d8b5)
+
 <br />
 <br />
  
-![frenzy2](https://github.com/user-attachments/assets/b9d57895-ad35-4546-a049-eee8c45a0969)
+
 <br />
 <br />
 
-![frenzy3](https://github.com/user-attachments/assets/d9b60ff4-be0b-4c83-9632-9bb1b2240392)
+
 <br />
 <br />
 
