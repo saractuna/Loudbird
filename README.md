@@ -8,8 +8,8 @@
 
 <h2>Languages and Utilities Used:</h2>
 
-- C#
- 
+- C# <i>- [click here to check out the code.]</i>
+
 - Unity
 <br />
 
@@ -17,6 +17,8 @@
  
 - Windows Speech
 
+
+[click here to check out the code.]: https://github.com/saractuna/Loudbird/tree/main/Scripts
 
 
 <h2>Snapshots</h2>
